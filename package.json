@@ -26,11 +26,11 @@
     "vite": "^6.4.5"
   },
   "devDependencies": {
-    "@cyclonedx/cyclonedx-npm": "^6.0.0",
+    "@cyclonedx/cyclonedx-npm": "^7.0.1",
     "@playwright/test": "^1.49.0",
     "@types/node": "^22.0.0",
-    "@typescript-eslint/eslint-plugin": "^8.66.0",
-    "@typescript-eslint/parser": "^8.66.0",
+    "@typescript-eslint/eslint-plugin": "^8.75.0",
+    "@typescript-eslint/parser": "^8.75.0",
     "@vitest/coverage-v8": "^4.1.7",
     "crap4js": "^1.0.1-beta.0",
     "eslint": "^9.0.0",
